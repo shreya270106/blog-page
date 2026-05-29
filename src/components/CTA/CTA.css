@@ -1,0 +1,75 @@
+.cta-section {
+  background: white;
+
+  padding: 60px 80px;
+}
+
+.cta-container {
+  background: #c9d0e7;
+  height: 350px;
+  border-radius: 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  overflow: hidden;
+
+  padding: 0 40px;
+}
+
+/* LEFT IMAGE */
+
+.cta-image {
+  flex: 1;
+}
+
+.cta-image img {
+  width: 100%;
+
+  max-width: 400px;
+
+  display: block;
+}
+
+/* RIGHT CONTENT */
+
+.cta-content {
+  flex: 1;
+
+  text-align: left;
+}
+
+.cta-content h2 {
+  font-size: 2.2rem;
+
+  color: white;
+
+  margin-bottom: 15px;
+}
+
+.cta-content p {
+  color: white;
+
+  line-height: 1.6;
+
+  margin-bottom: 20px;
+}
+
+.cta-content button {
+  background: #0f2d52;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 22px;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  font-family: "Times New Roman", Times, serif;
+}
